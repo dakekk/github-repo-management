@@ -1,0 +1,26 @@
+name: stale
+on:
+  schedule:
+    - cron: "0 1 * * *"   # 每天 01:00 UTC = 09:00 北京时间
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          days-before-pr-stale: 14
+          days-before-pr-close: 16     # 加上前面的 14 天，约 30 天关闭
+          days-before-issue-stale: 60
+          days-before-issue-close: 14
+          stale-pr-label: stale
+          stale-issue-label: stale
+          exempt-pr-labels: keep,pinned
+          exempt-issue-labels: keep,pinned,security
+          exempt-draft-pr: true
+          operations-per-run: 50

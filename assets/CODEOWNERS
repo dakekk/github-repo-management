@@ -1,0 +1,12 @@
+# 默认所有者为仓库维护团队（替换 {{ORG}}/{{TEAM}} 为实际 handle）
+*                       @{{ORG}}/{{TEAM}}
+
+# CI、模板、依赖配置变更需维护者评审
+/.github/               @{{ORG}}/{{TEAM}}
+/scripts/               @{{ORG}}/{{TEAM}}
+
+# 核心业务逻辑，需核心 owner 评审（按实际目录调整并取消注释）
+# /src/core/           @{{ORG}}/core-owners
+
+# 基础设施与部署（按需）
+# /infra/              @{{ORG}}/platform

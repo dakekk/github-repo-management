@@ -1,0 +1,8 @@
+- 分支：`main` 受保护 · 功能 `feat/<issue>-<slug>` · 修复 `fix/<issue>-<slug>` · hotfix 先修 main 再回合 release
+- 提交/PR 标题：`type(scope): 祈使句` · 关联 `Closes #n` · squash 合并 · 合并即删分支
+- 合并条件：CI 全绿 · 1 人批准（敏感路径 2 人）· 对话全 resolve · 分支最新
+- 评审 SLA：首响 ≤ 4 工作小时 · 结论 1 工作日 · 阻塞评论 24h 内回 · 大改先 Draft
+- 版本号：feat → Minor（X.(Y+1).0）· fix → Patch（X.Y.(Z+1)）· breaking（`!:` / `BREAKING CHANGE:` / 标签 breaking、compat）→ Major（(X+1).0.0）；用 `scripts/bump_version.py` 判定并打 `vX.Y.Z`
+- 安全：不要提交密钥（push protection 会拦）· 安全告警 Critical 7 天 / High 14 天
+- 文档：改行为必改文档；新文档要进 `docs/index.md` 索引
+- 月度：1 号跑 `repo_health.py` 出月报；陈旧分支先清单后归档

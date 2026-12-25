@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞（非公开）
+    url: https://github.com/{{OWNER}}/{{REPO}}/security/advisories/new
+    about: 请勿在公开 issue 中提交安全问题，请通过私有漏洞报告提交。
